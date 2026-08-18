@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+
+# env
+.env
+.env.local
+.env*.local
+
+# node / next
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# misc
+.DS_Store
+*.log

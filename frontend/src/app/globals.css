@@ -1,0 +1,22 @@
+/* frontend/src/app/globals.css */
+
+/* Tailwind base styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom global styles */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #f8fafc; /* light neutral background */
+}
+
+/* Smooth fonts */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reusable utility overrides if needed */
